@@ -5,7 +5,7 @@ JetBrains uses this **swot** repository to grant free licenses for JetBrains too
 
 `lib/domains` directory contains a hierarchically structured list of email domains belonging to educational institutions. The domains are mostly owned by colleges and universities, and also by groups of schools united together because they are sharing the same email domain between several institutions, such as Township High School District 211 of Cook County, Illinois.
 
-**Please notice that some email domains were abused in the past, and we don't trust them now**. The list of such domains is in the file https://github.com/JetBrains/swot/blob/master/lib/domains/abused.txt. If you are a student with email address in an abused domain, please request your free license with GitHub or ISIC authentication at **GitHub** or **ISIC** tabs at https://www.jetbrains.com/shop/eform/students. Teachers can request their licenses with their official documents, too (**Official Document** tab at https://www.jetbrains.com/shop/eform/students.
+**Please notice that some email domains were abused in the past, and we don't trust them now**. The list of such domains is in the file [`lib/domains/abused.txt`](lib/domains/abused.txt). Domains that are actively blocked by the compiler and validation code are listed in [`lib/domains/stoplist.txt`](lib/domains/stoplist.txt). If you are a student with email address in an abused or stop-listed domain, please request your free license with GitHub or ISIC authentication at **GitHub** or **ISIC** tabs at https://www.jetbrains.com/shop/eform/students. Teachers can request their licenses with their official documents, too (**Official Document** tab at https://www.jetbrains.com/shop/eform/students).
 
 ## Which educational institutions can be added to the repository?
 
@@ -54,4 +54,4 @@ However, if the upper-level domain is also used by alumni, research staff, and o
 If the university uses several email domains in different upper-level domains (for example, `euroacademia.ee` and `euroacademia.eu`), please submit several files with different paths and the same content (i.e., same name of the university) in your pull request.
 
 #### Some universities have their names duplicated in the first and the second line in the respective .txt file in this repository. Shall I put the university name twice in my .txt file to have the domain added?
-No, it's not needed. However, nothing bad happens if you do it, don't worry. It does not affect our decision on your request. 
+No, it's not needed. However, nothing bad happens if you do it, don't worry. It does not affect our decision on your request.  
