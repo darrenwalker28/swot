@@ -32,15 +32,15 @@ Change the file contents of the appropriate file.
 
 #### Deleting a School Name
 
-A simple `git rm` on the approriate file will do the trick.
+A simple `git rm` on the appropriate file will do the trick.
 
-#### Refer the stoplist
-Please do not suggest to add domains from the stoplist or abuse list. They're banned for the reason. The list currently looks like follows
-* si.edu - anyone could register a domain there
-* america.edu - anyone could register a domain there
-* californiacolleges.edu - anyone could register e-mail account there
-* cet.edu - this one's best. It could forward e-mails to your gmail.com even without registration. Cool.
-* australia.edu - anyone could register e-mail account there
-* liberty.edu - prior abuse
+#### Refer the stoplist and abuse list
+Please do not suggest to add domains from the stoplist (`lib/domains/stoplist.txt`) or abuse list (`lib/domains/abused.txt`). They're banned for a reason. Here are some notable examples:
+* si.edu - anyone could register a domain there (in `abused.txt`)
+* america.edu - anyone could register a domain there (in `stoplist.txt`)
+* californiacolleges.edu - anyone could register e-mail account there (in `abused.txt`)
+* cet.edu - this one's best. It could forward e-mails to your gmail.com even without registration. Cool. (in `stoplist.txt`)
+* australia.edu - anyone could register e-mail account there (in `stoplist.txt`)
+* liberty.edu - prior abuse (in `abused.txt`)
 
 We intentionally exclude alumni domains (like john.smith@alumni.stanford.edu) as well.
